@@ -904,7 +904,7 @@
       "stars": 0,
       "description": "Accessibility review agents for Claude Code, GitHub Copilot, and Claude Desktop. Eleven specialists that enforce WCAG 2.2 AA compliance so AI coding tools stop generating inaccessible code.",
       "validated": false,
-      "validation_error": "Missing YAML frontmatter"
+      "validation_error": "Download error: 404 Client Error: Not Found for url: https://api.github.com/repos/Community-Access/accessibility-agents/contents/prd.md"
     },
     {
       "repo_url": "https://github.com/AICommitApp/community",
@@ -1405,7 +1405,7 @@
       "stars": 0,
       "description": "Model Context Protocol Servers",
       "validated": false,
-      "validation_error": "Missing YAML frontmatter"
+      "validation_error": "Download error: 404 Client Error: Not Found for url: https://api.github.com/repos/modelcontextprotocol/servers/contents/CLAUDE.md"
     },
     {
       "repo_url": "https://github.com/ruvnet/ruflo",
@@ -1522,7 +1522,7 @@
       "stars": 0,
       "description": "Personal machine setup scripts and configurations",
       "validated": false,
-      "validation_error": "YAML parse error: mapping values are not allowed here\n  in \"<unicode string>\", line 2, column 245:\n     ... ot where the wording came from**: adding one bullet, tightening  ... \n                                         ^"
+      "validation_error": "YAML parse error: mapping values are not allowed here\n  in \"<unicode string>\", line 2, column 258:\n     ... ot where the wording came from**: adding one bullet, tightening  ... \n                                         ^"
     },
     {
       "repo_url": "https://github.com/netflyapp/youtube-music-cli",
@@ -1635,6 +1635,30 @@
       "query": "claude prompt template in:file extension:md",
       "stars": 0,
       "description": "Stratawright is an agentic DAW that your AI agent (Claude Code, Cursor, Codex) can natively control so you can focus purely on making music.",
+      "validated": false,
+      "validation_error": "Missing YAML frontmatter"
+    },
+    {
+      "repo_url": "https://github.com/zuri-lang/zuri",
+      "repo_name": "zuri-lang/zuri",
+      "file_path": "AI.md",
+      "file_url": "https://github.com/zuri-lang/zuri/blob/70a7533f32c0ad76a81877cac5152f1981e7c45b/AI.md",
+      "discovered_at": "2026-10-28 09:22:44 UTC",
+      "query": "claude prompt template in:file extension:md",
+      "stars": 0,
+      "description": " One language, one binary, the entire development lifecycle.",
+      "validated": false,
+      "validation_error": "Missing YAML frontmatter"
+    },
+    {
+      "repo_url": "https://github.com/iamzifei/show-me-the-money",
+      "repo_name": "iamzifei/show-me-the-money",
+      "file_path": "PRD.md",
+      "file_url": "https://github.com/iamzifei/show-me-the-money/blob/b1e2f9e81f3b8f442e6d820f8dd13b0b15273bd2/PRD.md",
+      "discovered_at": "2026-10-28 09:22:44 UTC",
+      "query": "claude prompt template in:file extension:md",
+      "stars": 0,
+      "description": "Claude Code skill suite that builds and runs a 24/7 automated business from scratch \u2014 from idea discovery to revenue generation.",
       "validated": false,
       "validation_error": "Missing YAML frontmatter"
     }
