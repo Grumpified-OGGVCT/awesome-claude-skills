@@ -1661,6 +1661,18 @@
       "description": "Claude Code skill suite that builds and runs a 24/7 automated business from scratch \u2014 from idea discovery to revenue generation.",
       "validated": false,
       "validation_error": "Missing YAML frontmatter"
+    },
+    {
+      "repo_url": "https://github.com/vivekchand/clawmetry",
+      "repo_name": "vivekchand/clawmetry",
+      "file_path": "PRD.md",
+      "file_url": "https://github.com/vivekchand/clawmetry/blob/cdd31d36b780192d0f8ed0826fa342b4f13d8bee/PRD.md",
+      "discovered_at": "2026-11-03 10:30:55 UTC",
+      "query": "claude prompt template in:file extension:md",
+      "stars": 0,
+      "description": "See your agent think. Zero-config observability & governance for 30 AI agent runtimes: Claude Code, OpenAI Codex, Hermes, OpenClaw & 26 more. Live token costs, sessions, tool calls, crons.",
+      "validated": false,
+      "validation_error": "Missing YAML frontmatter"
     }
   ],
   "integrated": [],
